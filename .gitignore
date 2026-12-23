@@ -1,0 +1,28 @@
+# Secrets & Credentials
+.env
+.env.*
+!.env.example
+gee-key.json
+*-key.json
+backend/gee-key.json
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python / Backend
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node / Next.js Frontend
+node_modules/
+frontend/.next/
+frontend/out/
+
+# OS & Logs
+.DS_Store
+Thumbs.db
+*.log

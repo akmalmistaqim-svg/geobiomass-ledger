@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-sans: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "Cascadia Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html,
+body {
+  height: 100%;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Ensure Leaflet map controls and draw toolbars look crisp over the basemap */
+.leaflet-container {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background-color: #e2e8f0;
+  z-index: 1;
+}
+
+.leaflet-draw-toolbar a {
+  background-color: #ffffff;
+  border-color: #cbd5e1;
+}
